@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>77 — Herramientas web rápidas y privadas</title>
+    <meta
+      name="description"
+      content="Catálogo de 30 herramientas web rápidas y privadas en español: generadores, conversores, texto y datos, calculadoras, CSS y productividad."
+    />
+    <meta property="og:title" content="77 — Herramientas web rápidas y privadas" />
+    <meta
+      property="og:description"
+      content="Catálogo de 30 herramientas web rápidas y privadas en español: generadores, conversores, texto y datos, calculadoras, CSS y productividad."
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true">77</span>
+          <span>
+            77 <span class="brand__sub">· Utilidades web</span>
+          </span>
+        </a>
+        <div class="header-actions">
+          <button id="fav-filter-btn" class="icon-btn" type="button" aria-pressed="false" title="Mostrar solo favoritos">
+            <span aria-hidden="true">★</span>
+            <span>Favoritos</span>
+          </button>
+          <button id="theme-toggle" class="icon-btn" type="button" aria-label="Cambiar tema" title="Cambiar tema">
+            <span id="theme-icon" aria-hidden="true">🌙</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h1 class="hero__title">Herramientas útiles, sin rodeos.</h1>
+        <p class="hero__desc">
+          30 utilidades rápidas en español que funcionan desde el navegador. Busca al instante, filtra por categoría y guarda tus favoritas.
+        </p>
+      </section>
+
+      <section class="controls" aria-label="Buscador y filtros">
+        <div class="search-row">
+          <div class="search-box">
+            <span class="search-box__icon" aria-hidden="true">🔍</span>
+            <input
+              id="search-input"
+              class="search-box__input"
+              type="search"
+              placeholder="Buscar herramienta (ej. qr, json, contraste, fechas, pomodoro...)"
+              autocomplete="off"
+              aria-label="Buscar herramientas"
+            />
+            <kbd class="search-box__kbd" aria-hidden="true">/</kbd>
+          </div>
+        </div>
+        <div id="category-filters" class="filter-bar" role="tablist" aria-label="Categorías"></div>
+      </section>
+
+      <div class="results-meta">
+        <span id="results-count"></span>
+        <button id="clear-filters" class="btn btn--sm" type="button" hidden>Limpiar filtros</button>
+      </div>
+
+      <section id="tools-grid" class="tools-grid" aria-live="polite"></section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <span>77 — Catálogo central desde <code class="mono">assets/js/registry.js</code></span>
+        <span id="footer-stats"></span>
+      </div>
+    </footer>
+
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
+</html>
